@@ -1,0 +1,14 @@
+# never commit data, derived files, models or the private site map
+Data/
+derived/
+tables/
+figures/
+manuscript/
+site_map_private.json
+*.wav
+*.npy
+*.npz
+*.pt
+*.pth
+*.xlsx
+__pycache__/
